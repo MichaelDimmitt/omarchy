@@ -14,6 +14,7 @@ Live sources, in case this file goes stale:
 `super space` - omarchy menu (launch anything, settings, install)<br/>
 `super alt space` - apps launcher<br/>
 `super k` - search all keybindings<br/>
+`super shift k` - keybindings for the focused app (foot, chromium, omawrite, ...; see [`app-keybindings/`](app-keybindings/))<br/>
 `super escape` - system menu (lock, suspend, restart, shutdown)<br/>
 `super ctrl o` - toggle menu<br/>
 `super ctrl h` - hardware menu<br/>
